@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=bd8ab918e387080aafacedca3dfc175b8e88676b47f24981c117dac0c3cc7245 -->
+<!-- phil-dev source-sha256=3b7fa218b83bbef22160a1e1324efab32e86b56debb5f03328ca926bd26e25be -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,23 @@
 Tous les changements notables de `phil/digital-signage` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.2-alpha - 2026-12-22
+
+### Modifié
+
+- Les dépendances de développement acceptent `phil/shifts` 0.4, la version mineure qu'ouvre sa branche principale, ainsi
+  que 0.3.
+
+### Corrigé
+
+- La fenêtre de couverture, le prochain changement d'un écran et la durée d'une conférence durent le temps prévu autour
+  d'un changement d'heure, quand l'horloge est dans un fuseau qui en a un : l'écart était d'une heure.
+
+### Sécurité
+
+- Exige `phil/pwa-bundle` 0.1.5-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.1.1-alpha - 2026-12-16
 
