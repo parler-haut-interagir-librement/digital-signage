@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=3b7fa218b83bbef22160a1e1324efab32e86b56debb5f03328ca926bd26e25be -->
+<!-- phil-dev source-sha256=908e401a1cb469b974c43cd12215782084525e2f13ce8df7139577cb4df7dfd1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,20 @@
 Tous les changements notables de `phil/digital-signage` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2026-12-26
+
+### Corrigé
+
+- `MercureScreenUpdates::subscribeUrl()` s'abonne par `match` à un hub Mercure 1.0, le réglage par défaut de
+  symfony/mercure 0.10, et par `topic` à un hub 0.x seulement. Elle écrivait toujours `topic`, qu'un hub 1.0 ne prend
+  pas : les écrans n'apprenaient un changement qu'à leur prochain
+  rechargement.
+
+### Sécurité
+
+- Le type de document d'un horaire Frab écrit en UTF-16 ou en UTF-32 est refusé aussi : il échappait au contrôle, qui
+  cherche `<!DOCTYPE` dans les octets, et une entité de 100 ko nommée 5 000 fois donnait 500 Mo de texte.
 
 ## 0.1.2-alpha - 2026-12-22
 
