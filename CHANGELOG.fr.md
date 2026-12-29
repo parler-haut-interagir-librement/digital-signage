@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=908e401a1cb469b974c43cd12215782084525e2f13ce8df7139577cb4df7dfd1 -->
+<!-- phil-dev source-sha256=b0820fd822ee2c7cfe1467abdf0f8ba3ebf7d6dfe4ec239aa704ab20b4a250b9 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,15 @@
 Tous les changements notables de `phil/digital-signage` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2026-12-29
+
+### Ajouté
+
+- `ScreenWatch` : garde l'heure de la dernière demande de chaque écran, dit lesquels répondent, se taisent ou n'ont
+  jamais été vus, et prévient l'équipe une fois quand un écran n'a rien demandé depuis quinze minutes, ou le temps que
+  vous réglez. L'application fournit le stockage, `ScreenContacts`, et le canal, `ScreenAlerts` ;
+  `InMemoryScreenContacts` sert aux tests.
 
 ## 0.1.3-alpha - 2026-12-26
 
