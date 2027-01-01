@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b0820fd822ee2c7cfe1467abdf0f8ba3ebf7d6dfe4ec239aa704ab20b4a250b9 -->
+<!-- phil-dev source-sha256=0d34ac33ec6cef14f24ab86afe354b5baa64b278a08a615a65aad21538c60dd2 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,15 @@
 Tous les changements notables de `phil/digital-signage` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.1-alpha - 2027-01-01
+
+### Corrigé
+
+- Un écran dont la langue s'écrit `fr_CA`, comme Symfony écrit une locale, n'avait ni horloge ni mise à jour en direct :
+  `Intl` ne prend que `fr-CA`. Le contrôleur prend maintenant les deux, et `fr_CA.UTF-8` ; une langue illisible donne une
+  horloge en anglais.
+- Une horloge qui ne peut pas s'écrire n'empêche plus l'écran de s'abonner à ses mises à jour.
 
 ## 0.2.0-alpha - 2026-12-29
 
